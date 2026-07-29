@@ -1,0 +1,7 @@
+@reference "../index.css";
+
+button {
+  @apply bg-green-300 size-[4rem]
+  inline-flex justify-center items-center rounded-full
+  hover:shadow-button;
+}

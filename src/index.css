@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-white: hsl(0 0% 100%);
+  --color-black: hsl(0 0% 0%);
+
+  --color-blue-950: hsl(218 23% 16%);
+  --color-blue-900: hsl(217 19% 24%);
+  --color-blue-600: hsl(217 19% 38%);
+  --color-blue-200: hsl(193 38% 86%);
+
+  --color-green-300: hsl(150 100% 66%);
+
+  /* Typography */
+  --font-manrope: "Manrope";
+
+  --text-28: 28px;
+  --text-24: 24px;
+  --text-13: 13px;
+
+  --leading-135: 1.35;
+
+  --tracking-03: 0.3px;
+  --tracking-4: 4px;
+
+  --spacing-0: 0px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+
+  --shadow-button: 0 0 2.5rem var(--color-green-300);
+  --shadow-card: 1.875rem 3.125rem 5rem var(--color-black);
+
+  --radius-15: 15px;
+}
+
+/* Base style */
+body {
+  @apply font-manrope bg-blue-950
+  flex justify-center
+  min-h-dvh w-full;
+}
+
+.page-shell {
+  @apply w-full max-w-[33.75rem] my-auto mx-16;
+}
+
+button {
+  @apply cursor-pointer transition duration-200;
+}
