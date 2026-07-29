@@ -29,7 +29,7 @@ Your users should be able to:
 
 ### Links
 
-- Solution URL:
+- Solution URL: https://github.com/JairRaid/Advice-generator
 - Live Site URL:
 
 ## My process

@@ -15,25 +15,25 @@
   /* Typography */
   --font-manrope: "Manrope";
 
-  --text-28: 28px;
-  --text-24: 24px;
-  --text-13: 13px;
+  --text-28: 1.75rem;
+  --text-24: 1.5rem;
+  --text-13: 0.8125rem;
 
   --leading-135: 1.35;
 
-  --tracking-03: 0.3px;
-  --tracking-4: 4px;
+  --tracking-03: 0.0187rem;
+  --tracking-4: 0.25rem;
 
-  --spacing-0: 0px;
-  --spacing-16: 16px;
-  --spacing-24: 24px;
-  --spacing-32: 32px;
-  --spacing-40: 40px;
+  --spacing-0: 0;
+  --spacing-16: 1rem;
+  --spacing-24: 1.5rem;
+  --spacing-32: 2rem;
+  --spacing-40: 2.5rem;
 
   --shadow-button: 0 0 2.5rem var(--color-green-300);
   --shadow-card: 1.875rem 3.125rem 5rem var(--color-black);
 
-  --radius-15: 15px;
+  --radius-15: 0.9375rem;
 }
 
 /* Base style */
