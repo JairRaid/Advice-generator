@@ -6,10 +6,15 @@ const Button = () => {
   const adviceContext = useContext(AdviceContext);
   if (!adviceContext) return null;
 
-  const { getAdvice } = adviceContext;
+  const { isLoading, getAdvice } = adviceContext;
 
   return (
-    <button type="button" aria-label="Get a random advice" onClick={getAdvice}>
+    <button
+      type="button"
+      aria-label="Get a random advice"
+      onClick={getAdvice}
+      disabled={isLoading}
+    >
       <svg
         width="24"
         height="24"
